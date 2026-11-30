@@ -18,7 +18,7 @@ The analysis covers data cleaning, statistical hypothesis testing, confidence in
 
 ### Page 1 — Main KPI Dashboard
 
-> 📸 *Insert screenshot of Page 1 of Power BI Dashboard here*
+
 
 ![Dashboard Page 1](Screenshot/Paage_1.png)
 
@@ -26,7 +26,7 @@ The analysis covers data cleaning, statistical hypothesis testing, confidence in
 
 ### Page 2 — Statistical Analysis & Weekly Trends
 
-> 📸 *Insert screenshot of Page 2 of Power BI Dashboard here*
+
 
 ![Dashboard Page 2](Screenshot/Page_2.png)
 
