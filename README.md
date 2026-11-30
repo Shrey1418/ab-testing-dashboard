@@ -137,9 +137,8 @@ The experiment had 80% power to detect a 2% relative improvement — adequate se
 
 ## 📅 Weekly Trend Analysis
 
-> 📸 *Insert screenshot of Weekly Conversion Rate Trend chart here*
 
-![Weekly Trend Chart](screenshots/weekly_trend.png)
+![Weekly Trend Chart](Screenshot/Page_3.png)
 
 | Week | Control CR | Treatment CR | Observation |
 |------|-----------|--------------|-------------|
